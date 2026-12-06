@@ -1,7 +1,7 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-# Reg. No.:
+# Date:06/12/2026
+# Reg. No.: 212225040479
 
 # Aim:
 To demonstrate the ability of text-to-Video generation tools to reproduce an existing Video by crafting precise prompts. The goal is to identify key elements within the Video and use these details to generate an Video as close as possible to the original.
@@ -51,10 +51,8 @@ Tools/LLMs for Video Generation:
 
 ## OUTPUT
 
+# AIM:
 
-# EXPERIMENT 9: EXPLORATION OF PROMPTING TECHNIQUES FOR IMAGE AND VIDEO GENERATION
-
-## AIM:
 To explore and understand various prompting techniques used for image and video generation through AI models. To demonstrate how simple, detailed, and refined prompts affect the quality, creativity, consistency, and visual appearance of AI-generated videos.
 
 ## REQUIREMENTS:
