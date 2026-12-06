@@ -98,7 +98,11 @@ A simple landscape video containing mountains, trees, and a river.
 
 
 
-https://github.com/user-attachments/assets/5840c6f6-87f4-414b-b705-2d582f63bae2
+
+
+https://github.com/user-attachments/assets/a601c6e7-2d92-4f7b-a514-4b178610bf99
+
+
 
 
 
@@ -129,6 +133,13 @@ Create a high-quality cinematic 4K nature video showing a peaceful mountain vall
 **Expected Output:**
 
 A visually attractive cinematic video with realistic movement, detailed natural scenery, smooth transitions, and consistent lighting.
+
+
+
+https://github.com/user-attachments/assets/42fe526e-da3a-46cd-8532-7b3e1d165388
+
+
+
 
 ## 4. NEGATIVE PROMPT
 
